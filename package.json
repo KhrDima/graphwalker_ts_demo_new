@@ -1,0 +1,46 @@
+{
+  "name": "graphwalker-ts-demo",
+  "version": "1.0.0",
+  "description": "GraphWalker TypeScript Demo - Model-Based Testing with TypeScript, Playwright and Cypress",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "demo": "ts-node tests/demo.test.ts",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:cypress": "cypress run",
+    "test:cypress:open": "cypress open",
+    "test:cypress:headed": "cypress run --headed",
+    "test:all": "npm run test && npm run test:cypress",
+    "install-browsers": "playwright install",
+    "clean": "rm -rf dist",
+    "dev": "ts-node --watch tests/demo.test.ts"
+  },
+  "keywords": [
+    "graphwalker",
+    "model-based-testing",
+    "typescript",
+    "playwright",
+    "cypress",
+    "testing",
+    "automation"
+  ],
+  "author": "GraphWalker Demo",
+  "license": "MIT",
+  "devDependencies": {
+    "@cypress/webpack-preprocessor": "^6.0.2",
+    "@playwright/test": "^1.55.0",
+    "@types/cypress": "^0.1.6",
+    "@types/node": "^24.3.1",
+    "cypress": "^13.17.0",
+    "playwright": "^1.55.0",
+    "ts-loader": "^9.5.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2",
+    "webpack": "^5.96.1"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
